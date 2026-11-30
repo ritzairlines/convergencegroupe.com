@@ -8,7 +8,7 @@
 <meta name="author" content="Ritz Mpindi">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://convergencegroupe.com/">
-<meta name="theme-color" content="#FBFAF8">
+<meta name="theme-color" content="#121214">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CØNVERGENCE">
@@ -103,498 +103,627 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <style>
-/* Layout: broadsheet companion — masthead, a red manifesto band, six capability columns, then engagement tiers with scope but no rate card. */
+/* Layout: same rules as Ritz's site: Anton for statements and figures, Helvetica for nav, headings and body, Newsreader kept only for the hero line, facts, the method chapters and the footer tag (his call Nov 30); here red leads (the method band) and the signature ornament is the Ø itself. Pill nav collapses to a round Ø badge. */
 :root{
-  --paper:#FBFAF8;--paper-2:#F1EFE9;--ink:#111113;--red:#CE3118;--grey:#55555A;--rule:#111113;
-  --disp:"Anton",Impact,"Haettenschweiler",sans-serif;
+  --ink:#121214;--ink-2:#1D1D21;--ink-soft:#2A2A2F;
+  --paper:#FAF9F6;--stone:#E8E6E1;--card:#F1EFEA;
+  --red:#CE3118;--red-deep:#A92710;--red-soft:#F6DCD5;
+  --grey:#5A5A60;--mute:#8C8C93;--line:rgba(18,18,20,.16);--line-inv:rgba(250,249,246,.2);
+  --disp:"Anton",Impact,"Haettenschweiler","Arial Narrow",sans-serif;
   --text:"Newsreader",Georgia,"Times New Roman",serif;
-  --util:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --r-card:22px;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-img{max-width:100%}
-[hidden]{display:none!important}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
-.wrap{max-width:72rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3,h4{margin:0;text-wrap:balance;font-weight:400}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+.wrap{max-width:76rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{margin:0;font-weight:400;text-wrap:balance}
 a{color:inherit}
-p{margin:0}
-.kicker{font-family:var(--util);font-size:.6875rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 .7rem}
-.hd{font-family:var(--disp);font-size:clamp(2rem,5.5vw,3.5rem);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;max-width:34rem}
+img{display:block}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.label{font-family:var(--sans);font-size:.6875rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.h2{font-family:var(--serif);font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.02;letter-spacing:-.015em}
+.h2,.when h2,.tri,.role h3,.tier h3,.addon h4,.face h3{font-weight:500;letter-spacing:-.02em}
+.acc summary,.uclist li{font-weight:500}
+.statement{font-family:var(--disp);text-transform:uppercase;line-height:.98;letter-spacing:-.01em}
+.lede{font-size:clamp(1.0625rem,1.9vw,1.25rem);line-height:1.55;max-width:42rem;color:var(--grey);margin:1.1rem 0 0}
+.o{color:var(--red)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)}
+.pill:hover,.pill:focus-visible{background:var(--red);border-color:var(--red);color:var(--paper)}
+.pill.solid{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.pill.solid:hover,.pill.solid:focus-visible{background:var(--red);border-color:var(--red)}
+.pill:active{transform:scale(.97)}
+.arrow{font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid var(--red);padding-bottom:2px}
+.arrow:hover,.arrow:focus-visible{color:var(--red)}
 
-.masthead{position:sticky;top:env(safe-area-inset-top,0px);z-index:29;background:var(--paper);border-bottom:2px solid var(--rule)}
-.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.65rem}
-.mh-name{font-family:var(--disp);font-size:1.125rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none}
-.mh-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.35rem clamp(.7rem,2.2vw,1.6rem)}
-.mh-nav a{font-family:var(--util);font-size:.625rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding-bottom:2px;border-bottom:2px solid transparent;transition:border-color .15s,color .15s}
-.mh-nav a:hover,.mh-nav a:focus-visible,.mh-nav a[aria-current="page"]{color:var(--red);border-color:var(--red)}
+/* Ø mark, drawn in CSS so it scales with type */
+.omark{display:inline-block;width:1em;height:1em;position:relative;vertical-align:-.12em}
+.omark::before{content:"";position:absolute;inset:.12em;border:.13em solid currentColor;border-radius:50%}
+.omark::after{content:"";position:absolute;left:50%;top:-.02em;width:.12em;height:1.04em;background:currentColor;transform:translateX(-50%) rotate(39deg)}
+
+/* nav */
+.navwrap{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 14px);z-index:50;display:flex;justify-content:center;pointer-events:none;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.navpill{pointer-events:auto;width:min(100%,48rem);border-radius:32px;background:rgba(250,249,246,.76);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(18,18,20,.08);box-shadow:0 10px 30px rgba(18,18,20,.16);overflow:hidden;transition:width .55s var(--ease),border-radius .55s var(--ease)}
+.navrow{display:flex;align-items:center;gap:.5rem;padding:.45rem .5rem .45rem .45rem;height:60px}
+.badge{flex:none;width:50px;height:50px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-content:center;border:0;cursor:pointer;font-size:1.6rem;position:relative;transition:background .25s}
+.badge .omark::after{background:var(--red);transition:background .25s}
+.badge:hover,.badge:focus-visible{background:var(--red)}
+.badge:hover .omark::after,.badge:focus-visible .omark::after{background:var(--ink)}
+.badge .x{display:none;font-family:var(--sans);font-size:1.4rem}
+.badge[aria-expanded="true"] .omark{display:none}.badge[aria-expanded="true"] .x{display:block}
+.navlinks{display:flex;flex:1;justify-content:center;gap:.15rem;min-width:0;transition:opacity .25s}
+.navlinks a{font-family:var(--serif);font-weight:500;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:.35rem .7rem;position:relative;z-index:0;white-space:nowrap}
+.navlinks a::before{content:"";position:absolute;inset:.15rem .35rem;background:var(--red);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+.navlinks a:hover,.navlinks a:focus-visible,.navlinks a.here{color:var(--paper)}
+.navlinks a:hover::before,.navlinks a:focus-visible::before,.navlinks a.here::before{transform:scaleX(1)}
+.navcta{flex:none;font-size:.6875rem;padding:.7rem 1.1rem;transition:opacity .25s}
+.compact .navpill{width:60px;height:60px;border-radius:50%;background:rgba(200,198,193,.9);border-color:rgba(18,18,20,.12)}
+.compact .navlinks,.compact .navcta{opacity:0;pointer-events:none}
+.compact .navrow{padding:0;height:100%;justify-content:center}
+.compact .badge{width:52px;height:52px}
+.sheet{position:fixed;inset:0;z-index:55;background:rgba(18,18,20,.84);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);color:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;padding-top:calc(env(safe-area-inset-top,0px) + 5.5rem);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 2rem);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s linear .3s}
+.sheet.open{opacity:1;visibility:visible;transition:opacity .3s,visibility 0s}
+.sheet a{font-family:var(--serif);font-weight:500;font-size:clamp(1.75rem,7vw,2.6rem);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--paper);padding:.1rem .5rem;line-height:1.2}
+.sheet a:hover,.sheet a:focus-visible{background:var(--red)}
+.sheet .mail{font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,249,246,.6);margin-top:1.5rem;user-select:all}
+.navwrap.sheet-open{z-index:58}
+@media (max-width:760px){.navpill{width:60px;height:60px;border-radius:50%;background:rgba(200,198,193,.9);border-color:rgba(18,18,20,.12)}.navlinks,.navcta{display:none}.navrow{padding:0;height:100%;justify-content:center}.badge{width:52px;height:52px}}
 
 /* hero */
-.hero{border-bottom:10px solid var(--rule)}
-.hero .wrap{padding-block:clamp(2rem,4.5vw,3.25rem)}
-.lockup{font-family:var(--disp);font-size:clamp(2.5rem,13vw,8.5rem);line-height:.84;letter-spacing:-.025em;text-transform:uppercase;word-break:break-word}
+.hero{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.hero .wrap{padding-block:clamp(8rem,16vw,11rem) clamp(3rem,7vw,5rem);position:relative;z-index:2}
+.hero .label{color:rgba(250,249,246,.7)}
+.hero .label .o{color:var(--red)}
+.lockup{font-family:var(--disp);font-size:clamp(3rem,12.5vw,10rem);line-height:.88;letter-spacing:-.015em;margin-top:1rem;overflow-wrap:anywhere}
 .lockup em{font-style:normal;color:var(--red)}
-.sub{font-family:var(--util);font-size:.6875rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);margin-top:1rem;border-top:3px solid var(--red);padding-top:.7rem;max-width:40rem;line-height:1.9}
-.deck{font-family:var(--text);font-size:clamp(1.25rem,3vw,1.875rem);line-height:1.3;max-width:34rem;margin-top:1.5rem}
-.deck i{font-style:italic;color:var(--red)}
+.deck{font-family:var(--text);font-size:clamp(1.25rem,2.4vw,1.85rem);line-height:1.2;max-width:68rem;margin:1.5rem 0 0;text-wrap:balance}
+.deck i{background:linear-gradient(transparent 60%,var(--red) 60%,var(--red) 92%,transparent 92%)}
+.hero .intro{margin:1.4rem 0 0;max-width:40rem;color:rgba(250,249,246,.75);font-size:clamp(1rem,1.7vw,1.125rem)}
+.hero .intro a{color:var(--paper);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+.heroacts{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:2rem}
+.heroacts .pill{color:var(--paper)}
+.heroacts .arrow{color:var(--paper)}
+.bigo{position:absolute;z-index:1;right:-6vw;top:50%;width:min(62vw,40rem);aspect-ratio:1;transform:translateY(-46%);pointer-events:none}
+.bigo::before{content:"";position:absolute;inset:8%;border:clamp(18px,3.4vw,44px) solid rgba(250,249,246,.07);border-radius:50%}
+.bigo::after{content:"";position:absolute;left:50%;top:-2%;width:clamp(16px,3vw,40px);height:104%;background:var(--red);opacity:.85;transform:translateX(-50%) rotate(39deg);transform-origin:center}
+@media (max-width:760px){.bigo{right:-30vw;opacity:.6}}
+.facts{background:var(--ink);color:var(--paper);border-top:1px solid var(--line-inv)}
+.facts .wrap{padding-block:1.5rem 2.25rem}
+.factgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.25rem 2rem;margin:0}
+.factgrid>div{min-width:0;border-top:1px solid var(--line-inv);padding-top:.8rem}
+.factgrid dt{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,249,246,.55)}
+.factgrid dd{margin:.4rem 0 0;font-family:var(--text);font-size:1.4rem;line-height:1.15}
 
-/* red band */
-.band-red{background:var(--red);color:#fff;border-bottom:2px solid var(--rule)}
-.band-red .wrap{padding-block:clamp(2.5rem,5vw,3.75rem)}
-.band-red .kicker{color:#fff}
-.band-red .hd{color:#fff}
-.band-red .lede{font-size:clamp(1.0625rem,2.2vw,1.25rem);line-height:1.5;max-width:38rem;margin-top:1.25rem;color:#fff}
-.stepgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.75rem;margin-top:2.5rem}
-.step{min-width:0;border-top:3px solid #fff;padding-top:.9rem}
-.step .n{font-family:var(--util);font-size:.625rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#fff}
-.step h3{font-family:var(--disp);font-size:1.5rem;text-transform:uppercase;letter-spacing:-.01em;margin-top:.5rem;color:#fff}
-.step p{margin-top:.6rem;font-size:.9375rem;line-height:1.5;color:#fff}
-.recent{margin-top:2rem;border-top:2px solid #fff;padding-top:1rem;font-family:var(--util);font-size:.8125rem;font-weight:500;line-height:1.8;color:#fff;max-width:46rem}
-.recent b{font-weight:600}
+/* blur reveal */
+.bl .w{display:inline-block;white-space:nowrap}
+.bl .c{display:inline-block;transition:filter .7s ease,opacity .7s ease}
+.bl.pre .c{filter:blur(12px);opacity:.15}
 
-/* bench */
-.bench{border-bottom:2px solid var(--rule)}
-.bench .wrap{padding-block:clamp(2.5rem,5vw,3.5rem)}
-.benchlede{max-width:40rem;margin-top:1.1rem;color:var(--grey)}
-.benchgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1px;background:var(--rule);border:2px solid var(--rule);margin-top:2rem}
-.benchgrid div{background:var(--paper);padding:.9rem 1rem;min-width:0;font-family:var(--util);font-size:.8125rem;font-weight:500;line-height:1.4}
-.benchgrid b{display:block;font-weight:600;color:var(--red);font-size:.5625rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.3rem}
+/* method scrollytelling */
+.method{background:var(--red);color:var(--paper)}
+.method .head{padding-block:clamp(3.5rem,7vw,5.5rem) 1rem}
+.method .label{color:rgba(250,249,246,.8)}
+.method .h2{margin-top:.8rem}
+.method .lede{color:rgba(250,249,246,.88)}
+.story{display:grid;grid-template-columns:1fr;gap:2rem;padding-block:1.5rem clamp(3.5rem,7vw,5.5rem)}
+@media (min-width:60rem){.story{grid-template-columns:17rem minmax(0,1fr);gap:4rem}}
+.toc{display:none}
+@media (min-width:60rem){.toc{display:block;position:sticky;top:6.5rem;align-self:start}}
+.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid rgba(250,249,246,.3);position:relative}
+.toc .rail{position:absolute;left:-2px;top:0;width:2px;height:0;background:var(--paper);transition:height .4s var(--ease)}
+.toc a{display:flex;gap:.8rem;align-items:baseline;padding:.5rem .2rem .5rem 1.1rem;text-decoration:none;font-family:var(--text);font-size:1.5rem;text-transform:uppercase;letter-spacing:.03em;color:rgba(250,249,246,.55);transition:color .25s}
+.toc a span{font-family:var(--sans);font-size:.6875rem;font-weight:700;letter-spacing:.08em}
+.toc a.on{color:var(--paper)}
+.toc a.on b{background:var(--ink);font-weight:400;padding:0 .2em}
+.toc a b{font-weight:400}
+.chapters{display:flex;flex-direction:column;gap:clamp(2.5rem,7vw,5rem);min-width:0}
+.ch{min-width:0;scroll-margin-top:6rem;border-top:1px solid rgba(250,249,246,.35);padding-top:1.4rem;display:grid;grid-template-columns:1fr;gap:.8rem}
+@media (min-width:46rem){.ch{grid-template-columns:9rem minmax(0,1fr);gap:2rem}}
+.ch .num{font-family:var(--disp);font-size:clamp(4rem,9vw,7rem);line-height:.85;color:var(--ink)}
+.ch .stage{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(250,249,246,.75)}
+.ch h3{font-family:var(--disp);text-transform:uppercase;font-size:clamp(2.6rem,6vw,4.5rem);line-height:.95;margin-top:.35rem}
+.ch p{margin:.8rem 0 0;font-family:var(--text);font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.35;max-width:36rem}
 
-/* accordion */
-.acc{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;background:none;border:0;padding:.35rem 0 0;margin:0;cursor:pointer;text-align:left;color:var(--ink);font:inherit;transition:color .15s}
-.acc:hover{color:var(--red)}
-.acc[aria-expanded="true"]{color:var(--red)}
-.acc h3{color:inherit}
-.ixmark{position:relative;width:.85rem;height:.85rem;flex:none}
-.ixmark::before,.ixmark::after{content:"";position:absolute;left:50%;top:50%;background:currentColor;transform:translate(-50%,-50%)}
-.ixmark::before{width:100%;height:2px}
-.ixmark::after{width:2px;height:100%;transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.acc[aria-expanded="true"] .ixmark::after{transform:translate(-50%,-50%) scaleY(0)}
-.accdetail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s cubic-bezier(.22,1,.36,1)}
-.accdetail.open{grid-template-rows:1fr}
-.accdetail>div{overflow:hidden;min-height:0}
-.hd.stack span{display:block}
-.hd.stack span+span{color:var(--red)}
-.banners{margin-top:1.5rem;border-top:2px solid var(--rule)}
-.banner{border-bottom:2px solid var(--rule)}
-.bannerbtn{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;padding:1.05rem 0;background:none;border:0;cursor:pointer;color:var(--ink);font:inherit;text-align:left;transition:color .15s,padding-left .3s cubic-bezier(.22,1,.36,1)}
-.bannerbtn:hover{color:var(--red);padding-left:.7rem}
-.bannerbtn[aria-expanded="true"]{color:var(--red);padding-left:.7rem}
-.bname{font-family:var(--disp);font-size:clamp(1.125rem,2.6vw,1.5rem);text-transform:uppercase;letter-spacing:-.01em;line-height:1.1}
-.banner .accdetail>div>p{margin:0 0 1.1rem;font-size:.9375rem;line-height:1.55;color:var(--grey);max-width:42rem}
-.blabel{font-family:var(--util);font-size:.5625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-top:2.25rem}
-.acc:active{transform:scale(.99)}
-.copy:active{transform:scale(.96)}
-.benchgrid div,.pkg{transition:transform .25s cubic-bezier(.22,1,.36,1)}
-.benchgrid div:hover,.pkg:hover{transform:translateY(-3px)}
-@media (prefers-reduced-motion:reduce){.accdetail,.ixmark::after,.benchgrid div,.pkg{transition:none}.benchgrid div:hover,.pkg:hover{transform:none}}
+/* when */
+.when .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.when .label{color:var(--red)}
+.when h2{font-family:var(--serif);font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.02;margin-top:.8rem;max-width:40rem}
+.uclist{list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid var(--ink);counter-reset:uc}
+.uclist li{counter-increment:uc;display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:1rem;align-items:baseline;padding-block:1rem;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(1.4rem,3.2vw,2.3rem);line-height:1.1;transition:color .2s,padding .3s var(--ease)}
+.uclist li::before{content:counter(uc,decimal-leading-zero);font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.1em;color:var(--red)}
+.uclist li:hover{color:var(--red);padding-left:.5rem}
 
-/* capabilities */
-.caps-sec{border-bottom:2px solid var(--rule)}
-.caps-sec .wrap{padding-block:clamp(2.5rem,5vw,3.5rem)}
-.capintro{max-width:36rem;margin-top:1.1rem;color:var(--grey)}
-.svcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2.25rem 1.75rem;margin-top:2.25rem}
-.svc{min-width:0;border-top:2px solid var(--rule);padding-top:.9rem}
-.svc .n{font-family:var(--util);font-size:.625rem;font-weight:600;letter-spacing:.12em;color:var(--red);font-variant-numeric:tabular-nums}
-.svc h3{font-family:var(--disp);font-size:1.1875rem;text-transform:uppercase;letter-spacing:-.005em;line-height:1.15;margin-top:.45rem}
-.svc .promise{margin-top:.4rem;font-size:.9375rem;color:var(--grey);line-height:1.5}
-.svc ul{margin:.8rem 0 0;padding:0;list-style:none}
-.svc li{font-family:var(--util);font-size:.75rem;font-weight:500;line-height:1.95;color:var(--ink);border-bottom:1px solid rgba(17,17,19,.12)}
-.svc .delivers{margin-top:.8rem;font-family:var(--util);font-size:.6875rem;font-weight:500;line-height:1.6;color:var(--grey);border-top:2px solid var(--red);padding-top:.5rem}
-.svc .delivers b{display:block;color:var(--ink);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.5625rem;margin-bottom:.3rem}
-.usecases{margin-top:2.25rem;border-top:2px solid var(--rule);padding-top:1.1rem}
-.usecases h4{font-family:var(--util);font-size:.5625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
-.uclist{list-style:none;margin:.9rem 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);column-gap:2.5rem;counter-reset:uc}
-@media (min-width:46rem){.uclist{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.uclist li{counter-increment:uc;display:flex;gap:.9rem;align-items:baseline;padding:.7rem 0;border-bottom:1px solid rgba(17,17,19,.12);font-family:var(--disp);font-size:clamp(1.0625rem,2vw,1.3125rem);line-height:1.15;text-transform:uppercase;letter-spacing:-.01em}
-.uclist li::before{content:counter(uc,decimal-leading-zero);flex:none;width:1.5rem;font-family:var(--util);font-size:.625rem;font-weight:600;letter-spacing:.12em;color:var(--red)}
+/* capabilities accordion */
+.caps{background:var(--card)}
+.caps .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.caps .label{color:var(--red)}
+.caps .h2{margin-top:.8rem;font-weight:700}
+.caps .h2 .ul{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em;text-decoration-color:var(--red)}
+.acc{margin-top:2rem;border-top:1px solid var(--ink)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;display:grid;grid-template-columns:3.5rem minmax(0,1fr) 1rem;gap:1rem;align-items:center;padding-block:1.25rem;cursor:pointer;font-family:var(--serif);font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.1;text-transform:uppercase;letter-spacing:.015em}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.1em;color:var(--red);text-transform:none}
+.acc summary:hover{color:var(--red)}
+.pm{position:relative;width:1rem;height:1rem}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;background:currentColor;transform:translate(-50%,-50%)}
+.pm::before{width:100%;height:2px}.pm::after{width:2px;height:100%;transition:transform .3s}
+details[open] .pm::after{transform:translate(-50%,-50%) scaleY(0)}
+.capbody{display:grid;grid-template-columns:1fr;gap:1.25rem;padding:0 0 1.75rem}
+@media (min-width:46rem){.capbody{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem;padding-left:4.5rem}}
+.capbody .promise{margin:0;font-family:var(--serif);font-size:1.3rem;line-height:1.3}
+.capbody ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.capbody li{font-size:.8125rem;font-weight:600;border:1.5px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:var(--paper)}
+.delivers{grid-column:1/-1;margin:0;border-left:3px solid var(--red);padding:.2rem 0 .2rem 1rem;color:var(--grey);font-size:.9375rem}
+.delivers b{display:block;font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:.25rem}
 
-/* packages */
-.pkg-sec{border-bottom:2px solid var(--rule);background:var(--paper-2)}
-.pkg-sec .wrap{padding-block:clamp(2.5rem,5vw,3.5rem)}
-.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem;margin-top:2rem}
-.pkg{min-width:0;border:2px solid var(--rule);padding:1.3rem;background:var(--paper)}
-.pkg .label{font-family:var(--util);font-size:.5625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
-.pkg h3{font-family:var(--disp);font-size:1.375rem;text-transform:uppercase;margin-top:.4rem;line-height:1.1}
-.pkg .best{margin-top:.45rem;font-size:.875rem;color:var(--grey);line-height:1.45}
-.pkg .commit{font-family:var(--disp);font-size:1.375rem;line-height:1;letter-spacing:-.01em;color:var(--red);margin-top:1.1rem}
-.pkg ul{margin:1rem 0 0;padding:0;list-style:none;border-top:2px solid var(--rule)}
-.pkg li{font-family:var(--util);font-size:.75rem;font-weight:500;line-height:1.95;color:var(--ink);border-bottom:1px solid rgba(17,17,19,.1)}
-.addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.5rem 1.75rem;margin-top:2.25rem;border-top:2px solid var(--rule);padding-top:1.2rem}
-.addon{min-width:0}
-.addon h4{font-family:var(--disp);font-size:1.0625rem;text-transform:uppercase;letter-spacing:-.005em;line-height:1.15}
-.addon .i{margin-top:.35rem;font-size:.875rem;color:var(--grey);line-height:1.45}
-.rationale{display:grid;grid-template-columns:1fr;gap:1.5rem;margin-top:2.25rem;border-top:2px solid var(--rule);padding-top:1.2rem}
-@media (min-width:46rem){.rationale{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}}
-.rationale h4{font-family:var(--util);font-size:.5625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
-.rationale p{margin-top:.55rem;font-size:.9375rem;color:var(--grey);line-height:1.55}
-.rationale b{color:var(--ink);font-weight:500}
+/* bench bento */
+.bench .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.bench .label{color:var(--red)}
+.tri{font-family:var(--disp);font-weight:400;font-size:clamp(3rem,9vw,6.5rem);line-height:.84;margin-top:1.2rem;text-transform:uppercase;letter-spacing:-.005em}
+.tri span{display:block;position:relative}
+.tri span+span{color:var(--paper);-webkit-text-stroke:.05em var(--ink);paint-order:stroke fill}
+.tri span:nth-child(2){color:var(--red)}
+.bento{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:2.25rem}
+@media (min-width:40rem){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64rem){.bento{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.role{border-radius:var(--r-card);padding:1.4rem;min-height:10rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;color:var(--paper);background:var(--ink);min-width:0;transition:transform .3s var(--ease),background .25s}
+.role:hover{transform:translateY(-4px);background:var(--red)}
+.role h3{font-family:var(--serif);font-size:2rem;line-height:1}
+.role p{margin:0;font-size:.9375rem;line-height:1.45;color:rgba(250,249,246,.88)}
+.role .k{font-family:var(--disp);font-size:clamp(2.6rem,5vw,3.5rem);line-height:.85;color:var(--red);transition:color .25s}
+.role:hover .k{color:var(--ink)}
+
+/* engagement */
+/* partners: the CØNVERGENCE chapter of the clients list on ritzmpindi.com */
+.partners .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.partners .label{color:var(--red);margin-bottom:.8rem}
+.pdeck{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem .9rem;max-width:56rem}
+@media (min-width:44rem){.pdeck{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem 1.2rem}}
+.pdeck li{perspective:1000px;min-width:0}
+.pc{-webkit-appearance:none;appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:block;width:100%;max-width:100%;aspect-ratio:5/7;position:relative;transform:rotate(var(--tilt,0deg));transition:transform .35s var(--ease),opacity .5s var(--ease);-webkit-tap-highlight-color:transparent}
+.pc:hover,.pc:focus-visible,.pc[aria-pressed="true"]{transform:rotate(0) translateY(-8px)}
+.pc:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:14px}
+.pc .in{position:absolute;inset:0;display:block;transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.pc[aria-pressed="true"] .in,.pc:focus-visible .in{transform:rotateY(180deg)}
+@media (hover:hover){.pc:hover .in{transform:rotateY(180deg)}}
+.pf,.pb{position:absolute;inset:0;display:flex;flex-direction:column;padding:.75rem;border-radius:14px;-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:0 10px 24px rgba(18,18,20,.14);overflow:hidden}
+.pf{background:var(--paper);border:1.5px solid var(--ink)}
+.pf::after{content:"";position:absolute;inset:.45rem;border:1px solid var(--line);border-radius:9px;pointer-events:none}
+.pb{background-color:var(--red);background-image:repeating-linear-gradient(45deg,rgba(250,249,246,.09) 0 2px,transparent 2px 11px);color:var(--paper);border:1.5px solid var(--red);transform:rotateY(180deg);padding:1rem}
+.idx{display:flex;flex-direction:column;align-items:center;width:max-content;font-family:var(--disp);font-size:1.45rem;line-height:.9;color:var(--red);position:relative;z-index:1}
+.idx .omark{font-size:.85rem;margin-top:.3rem;color:var(--ink)}
+.idx .omark::after{background:var(--red)}
+.idx.br{position:absolute;right:.75rem;bottom:.75rem;transform:rotate(180deg)}
+.pname{margin:auto 0;padding:0 .35rem;text-align:center;font-family:var(--sans);font-weight:500;letter-spacing:-.02em;font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.1;overflow-wrap:anywhere}
+.pk{font-size:.5625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(250,249,246,.85)}
+.pn{margin-top:.5rem;font-family:var(--sans);font-weight:500;letter-spacing:-.02em;font-size:1.15rem;line-height:1.1}
+.pt{margin-top:auto;font-size:.875rem;line-height:1.35}
+.deckhint{margin:1.2rem 0 0;font-size:.8125rem;color:var(--grey)}
+.pdeck.deal .pc{opacity:0;transform:translateY(28px) rotate(0)}
+.pdeck.deal.dealt .pc{opacity:1;transform:rotate(var(--tilt,0deg));transition-delay:calc(var(--i)*45ms)}
+.pdeck.deal.dealt .pc:hover,.pdeck.deal.dealt .pc:focus-visible,.pdeck.deal.dealt .pc[aria-pressed="true"]{transform:rotate(0) translateY(-8px);transition-delay:0s}
+/* originals: the studio's own shows, rooms and series */
+.originals{background:var(--ink);color:var(--paper)}
+.originals .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.originals .label{color:var(--red);margin-bottom:.8rem}
+.originals .bigtitle{border-color:var(--paper)}
+.originals .lede{color:rgba(250,249,246,.7)}
+.ogrid{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:2.25rem}
+@media (min-width:44rem){.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}.og-a,.og-e{grid-column:1/-1}}
+@media (min-width:64rem){.ogrid{grid-template-columns:repeat(6,minmax(0,1fr))}.og-a{grid-column:span 4}.og-b{grid-column:span 2}.og-c,.og-d{grid-column:span 3}.og-f{grid-column:span 2}.og-e{grid-column:span 4}}
+.og{position:relative;border-radius:var(--r-card);overflow:hidden;background:var(--ink-2);border:1px solid var(--line-inv);display:flex;flex-direction:column;min-width:0;color:inherit;text-decoration:none;transition:transform .3s var(--ease),border-color .25s}
+.og:hover{transform:translateY(-4px);border-color:var(--red)}
+.og .ph{aspect-ratio:16/9;max-width:100%;overflow:hidden;background:#000}
+.og .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .4s,transform .6s var(--ease)}
+.og:hover .ph img{filter:none;transform:scale(1.03)}
+.og .bd{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.og .k{margin:0;font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(250,249,246,.6)}
+.og h3{margin:0;font-family:var(--sans);font-weight:500;letter-spacing:-.02em;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1}
+.og p{margin:0;font-size:.9375rem;line-height:1.5;color:rgba(250,249,246,.8)}
+.og .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.og .tags span{font-size:.6875rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line-inv);border-radius:999px;padding:.3rem .7rem}
+.og .tags .hot{background:var(--red);border-color:var(--red)}
+.og .play{position:absolute;left:1rem;top:1rem;display:inline-flex;align-items:center;gap:.5rem;background:var(--red);color:var(--paper);border-radius:999px;padding:.55rem 1rem;font-size:.6875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.og .play::before{content:"";width:0;height:0;border-left:.6em solid currentColor;border-top:.38em solid transparent;border-bottom:.38em solid transparent}
+.og.red{background:var(--red);border-color:var(--red)}
+.og.red:hover{border-color:var(--paper)}
+.og.red .k{color:rgba(250,249,246,.85)}
+.og.red .tags span{border-color:rgba(250,249,246,.5)}
+.og .rr{display:block;font-family:var(--disp);font-size:clamp(4rem,9vw,6rem);line-height:.85;padding:1.4rem 1.4rem 0;color:var(--paper)}
+.og.soon{border-style:dashed;background:transparent;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.3rem 1.4rem}
+.og.soon:hover{transform:none;border-color:var(--line-inv)}
+.og.soon .big{font-family:var(--disp);text-transform:uppercase;font-size:clamp(2rem,5vw,3.4rem);line-height:.9;color:var(--red)}
+.eng{background:var(--stone)}
+.eng .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.bigtitle{font-family:var(--disp);font-size:clamp(3rem,11vw,9rem);line-height:.86;text-transform:uppercase;letter-spacing:-.015em;border-bottom:1px solid var(--ink);padding-bottom:.6rem}
+.eng .label{color:var(--red);margin-bottom:.8rem}
+.tiers{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:2rem}
+@media (min-width:56rem){.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tier{background:var(--paper);border-radius:var(--r-card);padding:1.6rem 1.5rem;display:flex;flex-direction:column;gap:.75rem;min-width:0;transition:transform .3s var(--ease),box-shadow .3s}
+.tier:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,18,20,.08)}
+.tier.feat{background:var(--ink);color:var(--paper)}
+.tier .lv{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.tier .lv span{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.tier .lv i{font-style:normal;font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:999px;padding:.3rem .7rem;opacity:.8}
+.tier h3{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.2rem);line-height:1.02}
+.tier .best{margin:0;color:var(--grey);font-size:.9375rem}
+.tier.feat .best{color:rgba(250,249,246,.72)}
+.tier ul{list-style:none;margin:.4rem 0 0;padding:0;border-top:1px solid var(--line)}
+.tier.feat ul,.tier.red ul{border-color:var(--line-inv)}
+.tier.red{background:var(--red);color:var(--paper)}
+.tier.red .best{color:rgba(250,249,246,.85)}
+.tier.red li::before{background:var(--paper)}
+.tier li{padding:.5rem 0 .5rem 1.4rem;border-bottom:1px solid var(--line);font-size:.9375rem;position:relative}
+.tier.feat li,.tier.red li{border-color:var(--line-inv)}
+.tier li::before{content:"";position:absolute;left:0;top:1.05em;width:.55rem;height:.55rem;background:var(--red)}
+.tier .scope{margin-top:auto;padding-top:.8rem;font-family:var(--sans);font-size:.6875rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.sub{margin:3rem 0 0;font-family:var(--sans);font-size:.6875rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
+.addons{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:1rem}
+@media (min-width:52rem){.addons{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.addon{border:1.5px solid var(--ink);border-radius:var(--r-card);padding:1.25rem 1.4rem;min-width:0;transition:background .2s,color .2s}
+.addon:hover{background:var(--ink);color:var(--paper)}
+.addon h4{font-family:var(--serif);font-size:1.45rem;line-height:1.05}
+.addon p{margin:.5rem 0 0;font-size:.875rem;opacity:.8}
+.how{margin-top:1rem;border-top:1px solid var(--ink)}
+.how summary{grid-template-columns:minmax(0,1fr) 1rem}
+
+/* scroll-lit line */
+.lit{background:var(--ink);color:var(--paper)}
+.lit .wrap{padding-block:clamp(5rem,12vw,9rem)}
+.lit .label{color:rgba(250,249,246,.6);margin-bottom:1.2rem}
+.lit .statement{font-size:clamp(2.2rem,6.4vw,5.25rem);max-width:60rem}
+.lit .c{color:rgba(250,249,246,var(--a,.16));transition:color .15s linear}
 
 /* contact */
-.contact .wrap{padding-block:clamp(2.75rem,5.5vw,4.25rem)}
-.closing{font-size:clamp(1.125rem,2.6vw,1.5rem);line-height:1.4;max-width:34rem;margin-top:1.25rem}
-.mail{font-family:var(--disp);font-size:clamp(1.5rem,7.6vw,4.25rem);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;color:var(--red);word-break:break-word;margin-top:1.5rem}
-.copy{margin-top:1.5rem;font-family:var(--util);font-size:.6875rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:none;border:2px solid var(--ink);border-radius:999px;color:var(--ink);padding:.7rem 1.25rem;cursor:pointer;transition:background .15s,color .15s}
-.copy:hover,.copy:focus-visible{background:var(--ink);color:var(--paper)}
-.backlink{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:2rem;border-top:2px solid var(--rule);padding-top:1rem}
-.backlink a{font-family:var(--util);font-size:.6875rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:2px}
-.backlink a:hover,.backlink a:focus-visible{color:var(--red)}
+.contact .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.cgrid{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:start}
+@media (min-width:60rem){.cgrid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:4rem}}
+.contact .label{color:var(--red)}
+.contact .h2{margin-top:.8rem;font-weight:700}
+.mailbox{margin-top:2rem;background:var(--card);border-radius:var(--r-card);padding:1.4rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.mail{margin:0;font-family:var(--serif);font-size:clamp(1.3rem,3.4vw,2.1rem);line-height:1.1;overflow-wrap:anywhere;user-select:all;min-width:0}
+.brief{margin-top:1rem;border:1.5px solid var(--ink);border-radius:var(--r-card);padding:1.25rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.brief>div{min-width:0;max-width:30rem}
+.brief .k{margin:0;font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.brief p{margin:.3rem 0 0}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.links a{font-size:.6875rem;padding:.6rem 1rem}
+.face{background:var(--ink);color:var(--paper);border-radius:var(--r-card);overflow:hidden}
+.face .img{aspect-ratio:4/5;max-width:100%;overflow:hidden;background:#fff}
+.face .img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.face .body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.4rem}
+.face .k{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,249,246,.6)}
+.face h3{font-family:var(--serif);font-size:1.9rem;line-height:1}
+.face p{margin:.3rem 0 0;font-size:.9375rem;color:rgba(250,249,246,.75)}
+.face .arrow{color:var(--paper);align-self:flex-start;margin-top:.8rem}
 
-footer{border-top:2px solid var(--rule)}
-footer .wrap{padding-block:1.5rem 2.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;font-family:var(--util);font-size:.625rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
-:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.intro{max-width:38rem;margin-top:1.25rem;color:var(--grey);font-size:1.0625rem;line-height:1.55}
-.intro a{color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
-.intro a:hover,.intro a:focus-visible{color:var(--red)}
-.svc h3 .acc,.pkg h3 .acc{font:inherit;letter-spacing:inherit;text-transform:inherit}
+/* curtain footer */
+main{position:relative;z-index:2;background:var(--paper)}
+.foot{background:var(--red);color:var(--paper)}
+.foot .wrap{padding-block:clamp(3rem,6vw,4.5rem) calc(env(safe-area-inset-bottom,0px) + 2rem)}
+.foot .big{font-family:var(--disp);font-size:clamp(2.8rem,10vw,8rem);line-height:.9;text-transform:uppercase;letter-spacing:-.01em}
+.foot .tag{font-family:var(--text);font-size:clamp(1.3rem,3vw,2rem);margin:.8rem 0 0}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;margin-top:2.5rem;border-top:1px solid rgba(250,249,246,.35);padding-top:1rem;font-family:var(--sans);font-size:.625rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.fbase a{text-decoration-color:var(--ink);text-underline-offset:3px}
+@media (min-width:56rem) and (min-height:700px){.curtain .foot{position:fixed;left:0;right:0;bottom:0;z-index:1}.curtain main{box-shadow:0 30px 60px rgba(18,18,20,.35)}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bl.pre .c{filter:none;opacity:1}
+  .role,.tier,.navpill,.uclist li,.pc,.pc .in{transition:none}
+}
 </style>
 </head>
 <body>
+<a class="sr" href="#method">Skip to the method</a>
 
-<div class="masthead" id="top">
-  <div class="wrap">
-    <a class="mh-name" href="#top">C&Oslash;NVERGENCE</a>
-    <nav class="mh-nav" aria-label="Primary">
-      <a href="#capabilities">Capabilities</a><a href="#engagement">Engagement</a><a href="#talk">Contact</a><a href="https://ritzmpindi.com/" rel="noopener">Ritz</a>
-    </nav>
+<div class="navwrap" id="navwrap">
+  <div class="navpill" id="navpill">
+    <div class="navrow">
+      <button class="badge" id="badge" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span class="omark" aria-hidden="true"></span><span class="x" aria-hidden="true">&times;</span></button>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#capabilities" data-sec="capabilities">Capabilities</a>
+        <a href="#partners" data-sec="partners">Partners</a>
+        <a href="#originals" data-sec="originals">Originals</a>
+        <a href="#engagement" data-sec="engagement">Engagement</a>
+      </nav>
+      <a class="pill solid navcta" href="#talk">Talk to Ritz</a>
+    </div>
   </div>
 </div>
 
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="#top">Home</a>
+  <a href="#method">Method</a>
+  <a href="#when">When to call</a>
+  <a href="#capabilities">Capabilities</a>
+  <a href="#bench">The bench</a>
+  <a href="#partners">Partners</a>
+  <a href="#originals">Originals</a>
+  <a href="#engagement">Engagement</a>
+  <a href="#talk">Contact</a>
+  <a href="https://ritzmpindi.com/" rel="noopener" target="_blank">Ritz &nearr;</a>
+  <p class="mail">ritz@convergencegroupe.com</p>
+</div>
+
 <main id="main">
-<header class="hero">
+<header class="hero" id="top">
+  <div class="bigo" aria-hidden="true"></div>
   <div class="wrap">
+    <p class="label">Where things come together <span class="o">&middot;</span> New York</p>
     <h1 class="lockup">C&Oslash;NVERGENCE<em>.</em></h1>
-    <p class="sub">Where things come together &middot; Strategic brand, marketing &amp; program leadership</p>
     <p class="deck">Senior marketing leadership <i>before you&rsquo;re ready to hire a full-time executive.</i></p>
-    <p class="intro">C&Oslash;NVERGENCE is <a href="https://ritzmpindi.com/" rel="noopener">Ritz Mpindi</a>&rsquo;s advisory practice in New York. The practice steps in as your fractional Head of Marketing, VP Marketing or CMO, for pre-seed to Series C companies in B2B SaaS, AI, developer platforms, marketplaces and consumer tech.</p>
+    <p class="intro">C&Oslash;NVERGENCE is <a href="https://ritzmpindi.com/" rel="noopener" target="_blank">Ritz Mpindi</a>&rsquo;s advisory practice in New York. The practice steps in as your fractional Head of Marketing, VP Marketing or CMO, for pre-seed to Series C companies in B2B SaaS, AI, developer platforms, marketplaces and consumer tech.</p>
+    <div class="heroacts">
+      <a class="pill" href="#talk">Tell Ritz what&rsquo;s stuck</a>
+      <a class="arrow" href="#engagement">See the engagements</a>
+    </div>
   </div>
 </header>
 
-<section class="band-red">
+<section class="facts" aria-label="At a glance">
   <div class="wrap">
-    <p class="kicker">The method</p>
-    <h2 class="hd">Assess. Align. Activate.</h2>
-    <p class="lede">Fast-growing companies often need senior marketing leadership before they can justify the hire. The work is strategic leadership, operational rigor and execution oversight. C&Oslash;NVERGENCE builds programs that scale, speeds up launches, and gets brand, growth and product teams pulling in one direction. Pre-seed to Series C.</p>
-    <div class="stepgrid">
-      <div class="step"><p class="n">Stage one</p><h3>Assess</h3><p>Read the position as it stands: audience, platform mix, what performs, and what the market already believes about you.</p></div>
-      <div class="step"><p class="n">Stage two</p><h3>Align</h3><p>Set positioning, pillars and cadence against a defined audience, so every program works toward one outcome.</p></div>
-      <div class="step"><p class="n">Stage three</p><h3>Activate</h3><p>Run the calendar, measure what moves, and keep relationships warm so the growth holds after the campaign ends.</p></div>
-    </div>
+    <dl class="factgrid">
+      <div><dt>Stage</dt><dd>Pre-seed to Series C</dd></div>
+      <div><dt>Roles</dt><dd>Head of Marketing, VP, CMO</dd></div>
+      <div><dt>Commitment</dt><dd>Three-month minimum</dd></div>
+      <div><dt>Working</dt><dd>Monthly retainer, hybrid</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="bench">
-  <div class="wrap">
-    <p class="kicker">The bench</p>
-    <h2 class="hd stack"><span>The team</span><span>L&rsquo;&eacute;quipe</span><span>Die Mannschaft</span></h2>
-    <p class="benchlede">C&Oslash;NVERGENCE is backed by a highly trusted, talent-dense network: the brand designers, paid leads, producers and PR operators Ritz has worked alongside throughout his career. Every engagement draws on it, so the people on your problem have solved it before.</p>
-    <div class="benchgrid">
-      <div><b>Leadership</b>Fractional CMO, VP Marketing, Head of Growth</div>
-      <div><b>Brand</b>Identity, design systems, art direction</div>
-      <div><b>Content</b>Video, podcast, editorial, social production</div>
-      <div><b>Earned</b>PR, media relations, executive thought leadership</div>
-      <div><b>Experiential</b>Events, activations, community programs</div>
-      <div><b>Performance</b>Paid media, lifecycle, marketing ops and data</div>
-    </div>
+<section class="method" id="method">
+  <div class="wrap head">
+    <p class="label">The method</p>
+    <h2 class="statement bl" style="font-size:clamp(2.6rem,8vw,6.5rem);margin-top:.9rem">Assess. Align. Activate.</h2>
+    <p class="lede">Fast-growing companies often need senior marketing leadership before they can justify the hire. The work is strategic leadership, operational rigor and execution oversight. C&Oslash;NVERGENCE builds programs that scale, speeds up launches, and gets brand, growth and product teams pulling in one direction.</p>
   </div>
-</section>
-
-<section class="caps-sec" id="capabilities">
-  <div class="wrap">
-    <p class="kicker">Capabilities</p>
-    <h2 class="hd">Generalist breadth. Specialist depth.</h2>
-    <p class="capintro">Across everything growth touches: strategy, brand, programs, systems, leadership and the numbers underneath.</p>
-    <div class="svcgrid">
-
-      <div class="svc">
-        <p class="n">01</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc01"><span>Marketing strategy &amp; growth architecture</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc01"><div>
-          <p class="promise">Build the marketing engine that drives acquisition and adoption.</p>
-        <ul>
-          <li>Go-to-market strategy</li>
-          <li>Brand positioning &amp; narrative</li>
-          <li>Integrated campaign planning</li>
-          <li>Product launch strategy</li>
-          <li>Budget allocation &amp; ROI modeling</li>
-          <li>ICP definition &amp; messaging</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Strategy roadmap (90&ndash;180 days) &middot; campaign architecture &middot; messaging framework &middot; GTM playbook &middot; KPI dashboards</p>
-        </div></div>
-      </div>
-
-      <div class="svc">
-        <p class="n">02</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc02"><span>Brand &amp; creative operations</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc02"><div>
-          <p class="promise">Build the operational infrastructure for marketing and brand teams to execute at scale.</p>
-        <ul>
-          <li>Brand system development</li>
-          <li>Design operations workflows</li>
-          <li>Creative production pipelines</li>
-          <li>Marketing intake frameworks</li>
-          <li>Asset management systems</li>
-          <li>Design collaboration structure</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Brand governance framework &middot; design ops playbook &middot; creative workflow system &middot; intake and prioritization model</p>
-        </div></div>
-      </div>
-
-      <div class="svc">
-        <p class="n">03</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc03"><span>Program &amp; campaign execution</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc03"><div>
-          <p class="promise">Lead the delivery of high-impact initiatives, start to finish.</p>
-        <ul>
-          <li>Full lifecycle program management</li>
-          <li>Campaign orchestration</li>
-          <li>Cross-functional coordination</li>
-          <li>Agency &amp; vendor management</li>
-          <li>Budget oversight</li>
-          <li>Timeline management</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Workback schedules &middot; program management frameworks &middot; launch plans &middot; campaign performance reporting</p>
-        </div></div>
-      </div>
-
-      <div class="svc">
-        <p class="n">04</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc04"><span>Marketing operations &amp; systems</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc04"><div>
-          <p class="promise">Build scalable marketing infrastructure that reports on itself.</p>
-        <ul>
-          <li>Marketing stack design</li>
-          <li>CRM integration (Salesforce, HubSpot)</li>
-          <li>Analytics and reporting systems</li>
-          <li>Attribution frameworks</li>
-          <li>Marketing automation</li>
-          <li>Operational dashboards</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Marketing ops architecture &middot; reporting dashboards &middot; data infrastructure &middot; attribution model</p>
-        </div></div>
-      </div>
-
-      <div class="svc">
-        <p class="n">05</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc05"><span>Cross-functional leadership</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc05"><div>
-          <p class="promise">Keep product, sales, marketing and leadership pointed at the same outcome.</p>
-        <ul>
-          <li>Executive reporting</li>
-          <li>Stakeholder alignment</li>
-          <li>RACI / DACI frameworks</li>
-          <li>Board-level reporting</li>
-          <li>Change management</li>
-          <li>Vendor management</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Executive marketing reports &middot; alignment frameworks &middot; operational cadences &middot; governance models</p>
-        </div></div>
-      </div>
-
-      <div class="svc">
-        <p class="n">06</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="svc06"><span>Performance optimization</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="svc06"><div>
-          <p class="promise">Continuously improve marketing ROI against a real baseline.</p>
-        <ul>
-          <li>Campaign performance analysis</li>
-          <li>Funnel optimization</li>
-          <li>Experimentation frameworks</li>
-          <li>Growth testing roadmaps</li>
-          <li>AI-driven marketing workflows</li>
-        </ul>
-        <p class="delivers"><b>Delivers</b>Growth experiment backlog &middot; marketing performance reports &middot; optimization plans</p>
-        </div></div>
-      </div>
-
-    </div>
-
-    <div class="usecases">
-      <h4>When companies bring C&Oslash;NVERGENCE in</h4>
-      <ol class="uclist">
-        <li>Launching a new product</li>
-        <li>Scaling marketing from 0 to 1</li>
-        <li>Preparing for Series A or B growth</li>
-        <li>Building the first marketing team</li>
-        <li>Fixing broken marketing operations</li>
-        <li>Repositioning the brand narrative</li>
-        <li>Preparing for an IPO or acquisition</li>
+  <div class="wrap story">
+    <aside class="toc" aria-label="Stages">
+      <ol id="toc">
+        <span class="rail" id="rail" aria-hidden="true"></span>
+        <li><a href="#m-assess"><span>01</span><b>Assess</b></a></li>
+        <li><a href="#m-align"><span>02</span><b>Align</b></a></li>
+        <li><a href="#m-activate"><span>03</span><b>Activate</b></a></li>
       </ol>
+    </aside>
+    <div class="chapters">
+      <article class="ch" id="m-assess"><p class="num">01</p><div><p class="stage">Stage one</p><h3>Assess</h3><p>Read the position as it stands: audience, platform mix, what performs, and what the market already believes about you.</p></div></article>
+      <article class="ch" id="m-align"><p class="num">02</p><div><p class="stage">Stage two</p><h3>Align</h3><p>Set positioning, pillars and cadence against a defined audience, so every program works toward one outcome.</p></div></article>
+      <article class="ch" id="m-activate"><p class="num">03</p><div><p class="stage">Stage three</p><h3>Activate</h3><p>Run the calendar, measure what moves, and keep relationships warm so the growth holds after the campaign ends.</p></div></article>
     </div>
   </div>
 </section>
 
-<section class="pkg-sec" id="engagement">
+<section class="when" id="when">
   <div class="wrap">
-    <p class="kicker">Engagement</p>
-    <h2 class="hd">Impact drivers</h2>
-    <div class="pkgs">
+    <p class="label">The moments</p>
+    <h2>When companies bring C&Oslash;NVERGENCE in</h2>
+    <ol class="uclist">
+      <li>Launching a new product</li>
+      <li>Scaling marketing from 0 to 1</li>
+      <li>Preparing for Series A or B growth</li>
+      <li>Building the first marketing team</li>
+      <li>Fixing broken marketing operations</li>
+      <li>Repositioning the brand narrative</li>
+      <li>Preparing for an IPO or acquisition</li>
+    </ol>
+  </div>
+</section>
 
-      <div class="pkg">
-        <p class="label">Starter</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="pkg1"><span>Fractional Head of Marketing</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="pkg1"><div>
-          <p class="best">Best for early-stage companies that need strategic guidance and a direction to run in.</p>
-        <p class="commit">Scope on request</p>
-        <ul>
-          <li>Marketing strategy development</li>
-          <li>GTM advisory</li>
-          <li>Campaign planning</li>
-          <li>Leadership alignment</li>
-          <li>KPI frameworks</li>
-        </ul>
-        </div></div>
-      </div>
-
-      <div class="pkg">
-        <p class="label">Growth</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="pkg2"><span>Fractional VP Marketing</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="pkg2"><div>
-          <p class="best">Best for Series A and B companies scaling execution past what the founder can carry.</p>
-        <p class="commit">Scope on request</p>
-        <ul>
-          <li>Strategy and execution oversight</li>
-          <li>Campaign and launch leadership</li>
-          <li>Marketing operations design</li>
-          <li>Cross-functional program management</li>
-          <li>Vendor and agency oversight</li>
-          <li>Executive reporting</li>
-        </ul>
-        </div></div>
-      </div>
-
-      <div class="pkg">
-        <p class="label">Scale</p>
-        <h3><button class="acc" type="button" aria-expanded="false" aria-controls="pkg3"><span>Fractional CMO</span><span class="ixmark" aria-hidden="true"></span></button></h3>
-        <div class="accdetail" id="pkg3"><div>
-          <p class="best">Best for companies preparing for major growth, a raise, or an exit.</p>
-        <p class="commit">Scope on request</p>
-        <ul>
-          <li>Full marketing leadership</li>
-          <li>Team building and hiring</li>
-          <li>Marketing infrastructure</li>
-          <li>Multi-channel campaigns</li>
-          <li>Brand transformation</li>
-          <li>Board-level reporting</li>
-          <li>Growth experimentation</li>
-        </ul>
-        </div></div>
-      </div>
-
+<section class="caps" id="capabilities">
+  <div class="wrap">
+    <p class="label">Capabilities</p>
+    <h2 class="h2">Generalist breadth. <span class="ul">Specialist depth.</span></h2>
+    <p class="lede">Across everything growth touches: strategy, brand, programs, systems, leadership and the numbers underneath.</p>
+    <div class="acc">
+      <details open><summary><span class="n">01</span><span>Marketing strategy &amp; growth architecture</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Build the marketing engine that drives acquisition and adoption.</p><ul><li>Go-to-market strategy</li><li>Brand positioning &amp; narrative</li><li>Integrated campaign planning</li><li>Product launch strategy</li><li>Budget allocation &amp; ROI modeling</li><li>ICP definition &amp; messaging</li></ul><p class="delivers"><b>Delivers</b>Strategy roadmap (90&ndash;180 days) &middot; campaign architecture &middot; messaging framework &middot; GTM playbook &middot; KPI dashboards</p></div></details>
+      <details><summary><span class="n">02</span><span>Brand &amp; creative operations</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Build the operational infrastructure for marketing and brand teams to execute at scale.</p><ul><li>Brand system development</li><li>Design operations workflows</li><li>Creative production pipelines</li><li>Marketing intake frameworks</li><li>Asset management systems</li><li>Design collaboration structure</li></ul><p class="delivers"><b>Delivers</b>Brand governance framework &middot; design ops playbook &middot; creative workflow system &middot; intake and prioritization model</p></div></details>
+      <details><summary><span class="n">03</span><span>Program &amp; campaign execution</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Lead the delivery of high-impact initiatives, start to finish.</p><ul><li>Full lifecycle program management</li><li>Campaign orchestration</li><li>Cross-functional coordination</li><li>Agency &amp; vendor management</li><li>Budget oversight</li><li>Timeline management</li></ul><p class="delivers"><b>Delivers</b>Workback schedules &middot; program management frameworks &middot; launch plans &middot; campaign performance reporting</p></div></details>
+      <details><summary><span class="n">04</span><span>Marketing operations &amp; systems</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Build scalable marketing infrastructure that reports on itself.</p><ul><li>Marketing stack design</li><li>CRM integration</li><li>Analytics and reporting systems</li><li>Attribution frameworks</li><li>Marketing automation</li><li>Operational dashboards</li></ul><p class="delivers"><b>Delivers</b>Marketing ops architecture &middot; reporting dashboards &middot; data infrastructure &middot; attribution model</p></div></details>
+      <details><summary><span class="n">05</span><span>Cross-functional leadership</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Keep product, sales, marketing and leadership pointed at the same outcome.</p><ul><li>Executive reporting</li><li>Stakeholder alignment</li><li>RACI / DACI frameworks</li><li>Board-level reporting</li><li>Change management</li><li>Vendor management</li></ul><p class="delivers"><b>Delivers</b>Executive marketing reports &middot; alignment frameworks &middot; operational cadences &middot; governance models</p></div></details>
+      <details><summary><span class="n">06</span><span>Performance optimization</span><span class="pm" aria-hidden="true"></span></summary><div class="capbody"><p class="promise">Continuously improve marketing ROI against a real baseline.</p><ul><li>Campaign performance analysis</li><li>Funnel optimization</li><li>Experimentation frameworks</li><li>Growth testing roadmaps</li><li>AI-driven marketing workflows</li></ul><p class="delivers"><b>Delivers</b>Growth experiment backlog &middot; marketing performance reports &middot; optimization plans</p></div></details>
     </div>
+  </div>
+</section>
 
-    <p class="blabel">Add-on programs</p>
-    <div class="banners">
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="add1">
-          <span class="bname">Product launch program</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="add1"><div>
-          <p>Launch strategy, campaign development, messaging and positioning, execution management. Priced per launch.</p>
-        </div></div>
-      </div>
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="add2">
-          <span class="bname">Brand system development</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="add2"><div>
-          <p>Brand strategy, design system, voice and messaging, governance.</p>
-        </div></div>
-      </div>
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="add3">
-          <span class="bname">Marketing operations setup</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="add3"><div>
-          <p>CRM integration, automation, analytics dashboards, attribution framework.</p>
-        </div></div>
-      </div>
+<section class="bench" id="bench">
+  <div class="wrap">
+    <p class="label">The bench</p>
+    <h2 class="tri"><span>The team</span><span>L&rsquo;&eacute;quipe</span><span>Die Mannschaft</span></h2>
+    <p class="lede">C&Oslash;NVERGENCE is backed by a highly trusted, talent-dense network: the brand designers, paid leads, producers and PR operators Ritz has worked alongside throughout his career. Every engagement draws on it, so the people on your problem have solved it before.</p>
+    <div class="bento">
+      <article class="role b1"><p class="k">01</p><div><h3>Leadership</h3><p>Fractional CMO, VP Marketing, Head of Growth</p></div></article>
+      <article class="role b2"><p class="k">02</p><div><h3>Brand</h3><p>Identity, design systems, art direction</p></div></article>
+      <article class="role b3"><p class="k">03</p><div><h3>Content</h3><p>Video, podcast, editorial, social production</p></div></article>
+      <article class="role b4"><p class="k">04</p><div><h3>Earned</h3><p>PR, media relations, executive thought leadership</p></div></article>
+      <article class="role b5"><p class="k">05</p><div><h3>Experiential</h3><p>Events, activations, community programs</p></div></article>
+      <article class="role b6"><p class="k">06</p><div><h3>Performance</h3><p>Paid media, lifecycle, marketing ops and data</p></div></article>
     </div>
+  </div>
+</section>
 
-    <p class="blabel">How this works</p>
-    <div class="banners">
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="why1">
-          <span class="bname">Why fractional</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="why1"><div>
-          <p>A senior marketing hire is a long search, a large package and a slow ramp. This is operator judgment in the room now, at a fraction of the cost and none of the hiring risk.</p>
-        </div></div>
-      </div>
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="why2">
-          <span class="bname">Who it fits</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="why2"><div>
-          <p>Pre-seed to Series C. B2B SaaS, AI companies, developer platforms, marketplaces and consumer tech.</p>
-        </div></div>
-      </div>
-      <div class="banner">
-        <button class="acc bannerbtn" type="button" aria-expanded="false" aria-controls="why3">
-          <span class="bname">How it runs</span><span class="ixmark" aria-hidden="true"></span>
-        </button>
-        <div class="accdetail" id="why3"><div>
-          <p>Three-month minimum. Monthly retainer. Hybrid working, embedded with the leadership team rather than bolted on beside it.</p>
-        </div></div>
-      </div>
+<section class="partners" id="partners">
+  <div class="wrap">
+    <p class="label">Partners</p>
+    <h2 class="bigtitle">Partners</h2>
+    <p class="lede">Founders, studios and agencies C&Oslash;NVERGENCE has advised, and the key accounts it has run.</p>
+    <ul class="pdeck" id="deck">
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-2.2deg;--i:0" aria-label="Sandbar: Series A &middot; creator and marketing strategy"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>01</span><span class="omark"></span></span><span class="pname">Sandbar</span><span class="idx br" aria-hidden="true"><span>01</span><span class="omark"></span></span></span><span class="pb"><span class="pk">01 &middot; C&Oslash;NVERGENCE</span><span class="pn">Sandbar</span><span class="pt">Series A &middot; creator and marketing strategy</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:1.4deg;--i:1" aria-label="Ioconic Ventures: Strategic advisory &middot; brand &middot; media"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>02</span><span class="omark"></span></span><span class="pname">Ioconic Ventures</span><span class="idx br" aria-hidden="true"><span>02</span><span class="omark"></span></span></span><span class="pb"><span class="pk">02 &middot; C&Oslash;NVERGENCE</span><span class="pn">Ioconic Ventures</span><span class="pt">Strategic advisory &middot; brand &middot; media</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-0.8deg;--i:2" aria-label="Butterfly Effect: Strategic advisory &middot; U.S. market entry"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>03</span><span class="omark"></span></span><span class="pname">Butterfly Effect</span><span class="idx br" aria-hidden="true"><span>03</span><span class="omark"></span></span></span><span class="pb"><span class="pk">03 &middot; C&Oslash;NVERGENCE</span><span class="pn">Butterfly Effect</span><span class="pt">Strategic advisory &middot; U.S. market entry</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:2deg;--i:3" aria-label="NOX Media: Fractional strategy"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>04</span><span class="omark"></span></span><span class="pname">NOX Media</span><span class="idx br" aria-hidden="true"><span>04</span><span class="omark"></span></span></span><span class="pb"><span class="pk">04 &middot; C&Oslash;NVERGENCE</span><span class="pn">NOX Media</span><span class="pt">Fractional strategy</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-1.6deg;--i:4" aria-label="The 5th Column: Strategic advisory"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>05</span><span class="omark"></span></span><span class="pname">The 5th Column</span><span class="idx br" aria-hidden="true"><span>05</span><span class="omark"></span></span></span><span class="pb"><span class="pk">05 &middot; C&Oslash;NVERGENCE</span><span class="pn">The 5th Column</span><span class="pt">Strategic advisory</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:0.9deg;--i:5" aria-label="Rich Roll: Key account &middot; podcast"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>06</span><span class="omark"></span></span><span class="pname">Rich Roll</span><span class="idx br" aria-hidden="true"><span>06</span><span class="omark"></span></span></span><span class="pb"><span class="pk">06 &middot; C&Oslash;NVERGENCE</span><span class="pn">Rich Roll</span><span class="pt">Key account &middot; podcast</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-2.4deg;--i:6" aria-label="TRUFF: Key account &middot; fractional social"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>07</span><span class="omark"></span></span><span class="pname">TRUFF</span><span class="idx br" aria-hidden="true"><span>07</span><span class="omark"></span></span></span><span class="pb"><span class="pk">07 &middot; C&Oslash;NVERGENCE</span><span class="pn">TRUFF</span><span class="pt">Key account &middot; fractional social</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:1.8deg;--i:7" aria-label="Ikonic Yachts: Key account &middot; fractional social"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>08</span><span class="omark"></span></span><span class="pname">Ikonic Yachts</span><span class="idx br" aria-hidden="true"><span>08</span><span class="omark"></span></span></span><span class="pb"><span class="pk">08 &middot; C&Oslash;NVERGENCE</span><span class="pn">Ikonic Yachts</span><span class="pt">Key account &middot; fractional social</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-1deg;--i:8" aria-label="Are We On Air: Key account &middot; podcast"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>09</span><span class="omark"></span></span><span class="pname">Are We On Air?</span><span class="idx br" aria-hidden="true"><span>09</span><span class="omark"></span></span></span><span class="pb"><span class="pk">09 &middot; C&Oslash;NVERGENCE</span><span class="pn">Are We On Air?</span><span class="pt">Key account &middot; podcast</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:2.3deg;--i:9" aria-label="Retrospect Studios: Publicis Groupe &middot; messaging and media strategy"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>10</span><span class="omark"></span></span><span class="pname">Retrospect Studios</span><span class="idx br" aria-hidden="true"><span>10</span><span class="omark"></span></span></span><span class="pb"><span class="pk">10 &middot; C&Oslash;NVERGENCE</span><span class="pn">Retrospect Studios</span><span class="pt">Publicis Groupe &middot; messaging and media strategy</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:-1.4deg;--i:10" aria-label="Endurance: Strategic advisory"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>11</span><span class="omark"></span></span><span class="pname">Endurance</span><span class="idx br" aria-hidden="true"><span>11</span><span class="omark"></span></span></span><span class="pb"><span class="pk">11 &middot; C&Oslash;NVERGENCE</span><span class="pn">Endurance</span><span class="pt">Strategic advisory</span></span></span></button></li>
+      <li><button class="pc" type="button" aria-pressed="false" style="--tilt:1.2deg;--i:11" aria-label="Untold: U.S. expansion PR"><span class="in"><span class="pf"><span class="idx" aria-hidden="true"><span>12</span><span class="omark"></span></span><span class="pname">Untold</span><span class="idx br" aria-hidden="true"><span>12</span><span class="omark"></span></span></span><span class="pb"><span class="pk">12 &middot; C&Oslash;NVERGENCE</span><span class="pn">Untold</span><span class="pt">U.S. expansion PR</span></span></span></button></li>
+    </ul>
+    <p class="deckhint">Hover or tap a card to turn it over.</p>
+  </div>
+</section>
+
+<section class="originals" id="originals">
+  <div class="wrap">
+    <p class="label">The studio</p>
+    <h2 class="bigtitle">Originals</h2>
+    <p class="lede">The shows, rooms and series C&Oslash;NVERGENCE makes for itself.</p>
+    <div class="ogrid">
+      <a class="og og-a" href="https://www.youtube.com/watch?v=1IirS0hKD5g" target="_blank" rel="noopener">
+        <div class="ph"><img loading="lazy" src="originals/burning-heart.jpg" alt="Archival family photo with the A B&#363;rning Heart title, from the teaser" width="1200" height="675"></div>
+        <span class="play">Watch the trailer</span>
+        <div class="bd"><p class="k">Docuseries &middot; Teaser, 2025</p><h3>A B&#363;rning Heart</h3><p>A docuseries, pitched and in development. Watch the teaser on YouTube &nearr;</p><div class="tags"><span>In development</span></div></div>
+      </a>
+      <article class="og og-b red">
+        <span class="rr" aria-hidden="true">R&amp;R</span>
+        <div class="bd"><p class="k">Podcast &middot; Q1 2027</p><h3>Ritz &amp; Repeat</h3><p>Conversations with entrepreneurs and industry leaders about the relationships that actually built their careers, because no one great is ever self-made.</p><div class="tags"><span>In production</span><span>Coming soon</span></div></div>
+      </article>
+      <article class="og og-c">
+        <div class="ph"><img loading="lazy" src="originals/dinners.jpg" alt="Guests laughing at an 8 to 10 Dinner" width="777" height="583"></div>
+        <div class="bd"><p class="k">Dinners &middot; Since Q1 2026</p><h3>8 to 10 Dinners</h3><p>An invite-only, semi-stealth dinner series. One table, a deliberately mixed guest list, and a good share of the introductions that later turn into business.</p><div class="tags"><span>Invite-only</span><span>Co-hosted</span><span class="hot">Every dinner sold out</span></div></div>
+      </article>
+      <article class="og og-d">
+        <div class="ph"><img loading="lazy" src="originals/saturday.jpg" alt="DJ decks and the Sat&#363;rday Service artist placard at The Gather Gala" width="1200" height="900"></div>
+        <div class="bd"><p class="k">Service &middot; Since Q1 2024</p><h3>Sat&#363;rday Service</h3><p>Social responsibility run as a service: live music, happy hours and monthly service outings for early-career New Yorkers. The room that shows up is the room that funds the meals.</p><div class="tags"><span>257 guests at launch</span><span>1,000+ meals funded</span><span class="hot">Sold out</span></div></div>
+      </article>
+      <article class="og og-f">
+        <div class="ph"><img loading="lazy" src="originals/vlg.jpg" alt="Guests standing in conversation at a VLG gathering" width="1200" height="900"></div>
+        <div class="bd"><p class="k">Community &middot; Since Q3 2024</p><h3>VLG</h3><p>Making the city a village. A community impact collective for city-based Christians and skeptics, 18 to 40, built on the premise that belonging shouldn&rsquo;t depend on hopefully meeting someone.</p><div class="tags"><span>100+ gatherings</span><span>Peak room 200+</span><span class="hot">Oversubscribed</span></div></div>
+      </article>
+      <div class="og og-e soon"><div><p class="k">What&rsquo;s next</p><p class="big">Coming soon&hellip;</p></div><p>More originals are in the works.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="eng" id="engagement">
+  <div class="wrap">
+    <p class="label">Engagement</p>
+    <h2 class="bigtitle">Impact drivers</h2>
+    <div class="tiers">
+      <article class="tier"><div class="lv"><span>Starter</span><i>Scope on request</i></div><h3>Fractional Head of Marketing</h3><p class="best">Best for early-stage companies that need strategic guidance and a direction to run in.</p><ul><li>Marketing strategy development</li><li>GTM advisory</li><li>Campaign planning</li><li>Leadership alignment</li><li>KPI frameworks</li></ul></article>
+      <article class="tier feat"><div class="lv"><span>Growth</span><i>Scope on request</i></div><h3>Fractional VP Marketing</h3><p class="best">Best for Series A and B companies scaling execution past what the founder can carry.</p><ul><li>Strategy and execution oversight</li><li>Campaign and launch leadership</li><li>Marketing operations design</li><li>Cross-functional program management</li><li>Vendor and agency oversight</li><li>Executive reporting</li></ul></article>
+      <article class="tier red"><div class="lv"><span>Scale</span><i>Scope on request</i></div><h3>Fractional CMO</h3><p class="best">Best for companies preparing for major growth, a raise, or an exit.</p><ul><li>Full marketing leadership</li><li>Team building and hiring</li><li>Marketing infrastructure</li><li>Multi-channel campaigns</li><li>Brand transformation</li><li>Board-level reporting</li><li>Growth experimentation</li></ul></article>
+    </div>
+    <p class="sub">Add-on programs</p>
+    <div class="addons">
+      <div class="addon"><h4>Product launch program</h4><p>Launch strategy, campaign development, messaging and positioning, execution management. Priced per launch.</p></div>
+      <div class="addon"><h4>Brand system development</h4><p>Brand strategy, design system, voice and messaging, governance.</p></div>
+      <div class="addon"><h4>Marketing operations setup</h4><p>CRM integration, automation, analytics dashboards, attribution framework.</p></div>
+    </div>
+    <p class="sub">How this works</p>
+    <div class="acc how">
+      <details><summary>Why fractional<span class="pm" aria-hidden="true"></span></summary><div class="capbody" style="padding-left:0"><p class="promise" style="grid-column:1/-1;max-width:44rem">A senior marketing hire is a long search, a large package and a slow ramp. This is operator judgment in the room now, at a fraction of the cost and none of the hiring risk.</p></div></details>
+      <details><summary>Who it fits<span class="pm" aria-hidden="true"></span></summary><div class="capbody" style="padding-left:0"><p class="promise" style="grid-column:1/-1;max-width:44rem">Pre-seed to Series C. B2B SaaS, AI companies, developer platforms, marketplaces and consumer tech.</p></div></details>
+      <details><summary>How it runs<span class="pm" aria-hidden="true"></span></summary><div class="capbody" style="padding-left:0"><p class="promise" style="grid-column:1/-1;max-width:44rem">Three-month minimum. Monthly retainer. Hybrid working, embedded with the leadership team rather than bolted on beside it.</p></div></details>
     </div>
   </div>
 </section>
 
 <section class="contact" id="talk">
-  <div class="wrap">
-    <p class="kicker">Start a conversation</p>
-    <h2 class="hd">Tell Ritz what&rsquo;s stuck</h2>
-    <p class="closing">Send the stage, the team and what isn&rsquo;t moving. If C&Oslash;NVERGENCE isn&rsquo;t the right fit, Ritz will say so.</p>
-    <p class="mail" id="email">ritz@convergencegroupe.com</p>
-    <button class="copy" id="copy" type="button">Copy address</button>
-    <div class="backlink">
-      <a href="/brief/">Project brief</a>
-      <a href="https://ritzmpindi.com/#work" rel="noopener">Ritz&rsquo;s work</a>
-      <a href="https://ritzmpindi.com/#index" rel="noopener">Background</a>
-      <a href="https://www.linkedin.com/in/ritz-mpindi-047686101" target="_blank" rel="me noopener">LinkedIn</a>
-      <a href="https://www.instagram.com/ritzairlines" target="_blank" rel="me noopener">Instagram</a>
-      <a href="https://x.com/ritzairlines" target="_blank" rel="me noopener">X</a>
+  <div class="wrap cgrid">
+    <div style="min-width:0">
+      <p class="label">Start a conversation</p>
+      <h2 class="h2">Tell Ritz what&rsquo;s stuck</h2>
+      <div class="brief"><div><p class="k">Ready to scope it?</p><p>The project brief covers goals, deliverables, timing and budget. About 5 minutes.</p></div><a class="pill solid" href="/brief/">Fill in the project brief</a></div>
+      <div class="mailbox">
+        <p class="mail" id="email">ritz@convergencegroupe.com</p>
+        <button class="pill solid" id="copy" type="button">Copy address</button>
+      </div>
+      <div class="links">
+        <a class="pill" href="https://ritzmpindi.com/#work" rel="noopener" target="_blank">Ritz&rsquo;s work</a>
+        <a class="pill" href="https://www.linkedin.com/in/ritz-mpindi-047686101" target="_blank" rel="me noopener">LinkedIn</a>
+        <a class="pill" href="https://www.instagram.com/ritzairlines" target="_blank" rel="me noopener">Instagram</a>
+        <a class="pill" href="https://x.com/ritzairlines" target="_blank" rel="me noopener">X</a>
+      </div>
     </div>
+    <aside class="face">
+      <div class="img"><img loading="lazy" src="host.jpg" alt="Portrait of Ritz Mpindi in a corduroy jacket over a hoodie" width="1000" height="1250"></div>
+      <div class="body">
+        <p class="k">Founder</p>
+        <h3>Ritz Mpindi</h3>
+        <p>Founder of C&Oslash;NVERGENCE. Go-to-market, storytelling and live events, New York.</p>
+        <a class="arrow" href="https://ritzmpindi.com/" rel="noopener" target="_blank">Background &nearr;</a>
+      </div>
+    </aside>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap"><span>&copy; 2026 C&Oslash;NVERGENCE &middot; New York City</span><span>The company behind Burning Hearts &middot; Founded by <a href="https://ritzmpindi.com/" rel="noopener">Ritz Mpindi</a></span></div>
+<footer class="foot" id="foot">
+  <div class="wrap">
+    <p class="big">C<span class="omark" aria-hidden="true"></span><span class="sr">&Oslash;</span>NVERGENCE.</p>
+    <p class="tag">Where things come together.</p>
+    <div class="fbase"><span>&copy; 2026 C&Oslash;NVERGENCE &middot; New York City</span><span>The company behind Burning Hearts &middot; Founded by <a href="https://ritzmpindi.com/" rel="noopener" target="_blank">Ritz Mpindi</a></span></div>
+  </div>
 </footer>
 
 <script>
 (function(){
-  if(location.hash && location.hash !== '#top') return;
-  try{history.scrollRestoration='manual'}catch(e){}
-  window.scrollTo(0,0);
-  window.addEventListener('load',function(){window.scrollTo(0,0)});
-})();
-(function(){
-  var accs=document.querySelectorAll('.acc');
-  for(var i=0;i<accs.length;i++){
-    accs[i].addEventListener('click',function(){
-      var id=this.getAttribute('aria-controls'),panel=document.getElementById(id);
-      if(!panel)return;
-      var isOpen=panel.classList.toggle('open');
-      this.setAttribute('aria-expanded',isOpen?'true':'false');
-    });
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var wrap=$('#navwrap'),badge=$('#badge'),sheet=$('#sheet'),hero=$('#top'),narrow=matchMedia('(max-width:760px)');
+  function compactNow(){return narrow.matches||document.documentElement.classList.contains('compact')}
+  function onScroll(){document.documentElement.classList.toggle('compact',hero.getBoundingClientRect().bottom<90)}
+  function setSheet(o){sheet.classList.toggle('open',o);sheet.setAttribute('aria-hidden',o?'false':'true');wrap.classList.toggle('sheet-open',o);badge.setAttribute('aria-expanded',o?'true':'false');badge.setAttribute('aria-label',o?'Close menu':'Open menu')}
+  badge.addEventListener('click',function(){if(sheet.classList.contains('open')){setSheet(false);return}if(compactNow())setSheet(true);else window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+  $$('a',sheet).forEach(function(a){a.addEventListener('click',function(){setSheet(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('open')){setSheet(false);badge.focus()}});
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var navA=$$('.navlinks a[data-sec]');
+  if('IntersectionObserver' in window){var so=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)navA.forEach(function(a){a.classList.toggle('here',a.getAttribute('data-sec')===en.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});['capabilities','partners','originals','engagement'].forEach(function(id){so.observe(document.getElementById(id))})}
+
+  function split(el){
+    var walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[],n,out=[];
+    while(n=walker.nextNode())nodes.push(n);
+    nodes.forEach(function(tn){var frag=document.createDocumentFragment();
+      tn.nodeValue.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(' '));return}
+        var ws=document.createElement('span');ws.className='w';Array.from(w).forEach(function(ch){var c=document.createElement('span');c.className='c';c.textContent=ch;ws.appendChild(c);out.push(c)});frag.appendChild(ws)});
+      tn.parentNode.replaceChild(frag,tn)});
+    return out;
   }
-})();
-(function(){
-  var btn=document.getElementById('copy'),el=document.getElementById('email');
-  if(!btn||!el)return;
+  $$('.bl').forEach(function(el){var cs=split(el);if(reduce||!('IntersectionObserver' in window))return;if(el.getBoundingClientRect().top<window.innerHeight)return;
+    el.classList.add('pre');cs.forEach(function(c,i){c.style.transitionDelay=(i*22)+'ms'});
+    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();el.classList.remove('pre')}},{threshold:.35});o.observe(el);setTimeout(function(){el.classList.remove('pre')},12000)});
+
+  var lit=$('#litline');if(lit){var lc=split(lit);
+    if(!reduce){var up=function(){var r=lit.getBoundingClientRect(),vh=window.innerHeight,p=(vh*.85-r.top)/(r.height+vh*.45);p=Math.max(0,Math.min(1,p));var k=p*lc.length;for(var i=0;i<lc.length;i++)lc[i].style.setProperty('--a',Math.max(.16,Math.min(1,k-i+1)).toFixed(2))};window.addEventListener('scroll',up,{passive:true});window.addEventListener('resize',up);up()}
+    else lc.forEach(function(c){c.style.setProperty('--a','1')})}
+
+  var chs=$$('.ch'),links=$$('#toc a'),rail=$('#rail');
+  function setActive(i){links.forEach(function(a,j){a.classList.toggle('on',j===i);if(j===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});if(rail&&links[i]){var li=links[i].parentNode;rail.style.height=(li.offsetTop+li.offsetHeight)+'px'}}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)setActive(chs.indexOf(en.target))})},{rootMargin:'-40% 0px -55% 0px'});chs.forEach(function(c){io.observe(c)})}
+  setActive(0);
+
+  var btn=$('#copy'),em=$('#email');
   btn.addEventListener('click',function(){
     var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy address'},1800)};
-    var fallback=function(){try{var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected — press ⌘C';setTimeout(function(){btn.textContent='Copy address'},2600)}catch(e){}};
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(el.textContent.trim()).then(done,fallback)}else{fallback()}
+    var fb=function(){try{var r=document.createRange();r.selectNodeContents(em);var s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected, press Copy';setTimeout(function(){btn.textContent='Copy address'},2600)}catch(e){}};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(em.textContent.trim()).then(done,fb);else fb();
   });
+
+  var foot=$('#foot'),main=$('#main'),mq=matchMedia('(min-width:56rem) and (min-height:700px)');
+  function curtain(){var on=mq.matches&&foot.offsetHeight<window.innerHeight*.9;document.documentElement.classList.toggle('curtain',on);main.style.marginBottom=on?foot.offsetHeight+'px':''}
+  window.addEventListener('resize',curtain);curtain();
+
+  var deck=$('#deck');
+  if(deck){
+    var hov=matchMedia('(hover:hover)');
+    $$('.pc',deck).forEach(function(b){b.addEventListener('click',function(){if(hov.matches)return;var on=b.getAttribute('aria-pressed')!=='true';$$('.pc',deck).forEach(function(o){o.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',on?'true':'false')})});
+    if(!reduce&&'IntersectionObserver' in window){deck.classList.add('deal');var dio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){deck.classList.add('dealt');dio.disconnect()}})},{rootMargin:'0px 0px -12% 0px'});dio.observe(deck)}
+  }
 })();
 </script>
 </body>
