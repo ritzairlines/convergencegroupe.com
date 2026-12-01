@@ -1,0 +1,5 @@
+/* Ø mark, drawn in CSS so it scales with type */
+.omark{display:inline-block;width:1em;height:1em;position:relative;vertical-align:-.12em}
+.omark::before{content:"";position:absolute;inset:.12em;border:.13em solid currentColor;border-radius:50%}
+.omark::after{content:"";position:absolute;left:50%;top:-.02em;width:.12em;height:1.04em;background:currentColor;transform:translateX(-50%) rotate(39deg)}
+

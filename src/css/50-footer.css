@@ -1,0 +1,11 @@
+/* curtain footer */
+main{position:relative;z-index:2;background:var(--paper)}
+.foot{background:var(--red);color:var(--paper)}
+.foot .wrap{padding-block:clamp(3rem,6vw,4.5rem) calc(env(safe-area-inset-bottom,0px) + 2rem)}
+.foot .big{font-family:var(--disp);font-size:clamp(2.8rem,10vw,8rem);line-height:.9;text-transform:uppercase;letter-spacing:-.01em}
+.foot .tag{font-family:var(--text);font-size:clamp(1.3rem,3vw,2rem);margin:.8rem 0 0}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;margin-top:2.5rem;border-top:1px solid rgba(250,249,246,.35);padding-top:1rem;font-family:var(--sans);font-size:.625rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.fbase a{text-decoration-color:var(--ink);text-underline-offset:3px}
+/* the footer waits under the page and is uncovered as the page scrolls away: sticky does it, no script */
+@media (min-width:56rem) and (min-height:700px){.foot{position:sticky;bottom:0;z-index:1}main{box-shadow:0 30px 60px rgba(18,18,20,.35)}}
+

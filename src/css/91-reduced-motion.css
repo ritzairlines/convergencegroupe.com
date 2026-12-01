@@ -1,0 +1,6 @@
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bl.pre .c{filter:none;opacity:1}
+  .role,.tier,.navpill,.uclist li,.pc,.pc .in,.pf,.pb{transition:none}
+  .tk-track,.tk2-track{animation:none}
+}

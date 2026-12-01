@@ -1,0 +1,42 @@
+/* hero */
+.hero{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.hero .wrap{padding-block:clamp(8rem,16vw,11rem) clamp(3rem,7vw,5rem);position:relative;z-index:2}
+.hero .label{color:rgba(250,249,246,.7)}
+.hero .label .o{color:var(--red)}
+.lockup{font-family:var(--disp);font-size:clamp(3rem,12.5vw,10rem);line-height:.88;letter-spacing:-.015em;margin-top:1rem;overflow-wrap:anywhere}
+.lockup em{font-style:normal;color:var(--red)}
+.deck{font-family:var(--text);font-size:clamp(1.25rem,2.4vw,1.85rem);line-height:1.2;max-width:68rem;margin:1.5rem 0 0;text-wrap:balance}
+.deck i{background:linear-gradient(transparent 60%,var(--red) 60%,var(--red) 92%,transparent 92%)}
+.hero .intro{margin:1.4rem 0 0;max-width:40rem;color:rgba(250,249,246,.75);font-size:clamp(1rem,1.7vw,1.125rem)}
+.hero .intro a{color:var(--paper);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+.heroacts{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:2rem}
+.heroacts .pill{color:var(--paper)}
+.heroacts .arrow{color:var(--paper)}
+.bigo{position:absolute;z-index:1;right:-6vw;top:50%;width:min(62vw,40rem);aspect-ratio:1;transform:translateY(-46%);pointer-events:none}
+.bigo::before{content:"";position:absolute;inset:8%;border:clamp(18px,3.4vw,44px) solid rgba(250,249,246,.07);border-radius:50%}
+.bigo::after{content:"";position:absolute;left:50%;top:-2%;width:clamp(16px,3vw,40px);height:104%;background:var(--red);opacity:.85;transform:translateX(-50%) rotate(39deg);transform-origin:center}
+@media (max-width:760px){.bigo{right:-30vw;opacity:.6}}
+.facts{background:var(--ink);color:var(--paper);border-top:1px solid var(--line-inv)}
+.facts .wrap{padding-block:1.5rem 2.25rem}
+.factgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.25rem 2rem;margin:0}
+.factgrid>div{min-width:0;border-top:1px solid var(--line-inv);padding-top:.8rem}
+.factgrid dt{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,249,246,.55)}
+.factgrid dd{margin:.4rem 0 0;font-family:var(--text);font-size:1.4rem;line-height:1.15}
+/* tickers: the same red and white pair as ritzmpindi.com */
+.tickers{position:relative;z-index:3;margin-top:calc(env(safe-area-inset-top,0px) + 5.5rem)}
+.ticker{background:var(--red);color:#fff;overflow:hidden;border-top:2px solid var(--ink)}
+.tk-track{display:flex;width:max-content;animation:slide 48s linear infinite}
+.tk-track>div{display:flex}
+.tk-track span{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.55rem 1.25rem;white-space:nowrap;line-height:1.6}
+@keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.ticker2{background:var(--paper);color:var(--ink);overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tk2-track{display:flex;width:max-content;animation:slide2 56s linear infinite}
+.tk2-track>div{display:flex;align-items:center}
+.tk2-track span{padding:.65rem 1.15rem;white-space:nowrap;line-height:1.6}
+@keyframes slide2{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.tk2-label{font-family:var(--sans);font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.tk2-sans{font-family:var(--sans);font-size:.9375rem;font-weight:700;letter-spacing:-.015em}
+.tk2-serif{font-family:var(--text);font-size:1.0625rem;font-weight:500;font-style:italic}
+.tk2-caps{font-family:var(--sans);font-size:.875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.tk2-div{color:rgba(18,18,20,.28);padding-inline:.5rem}
+.hero .tickers+.wrap{padding-top:clamp(2.25rem,5vw,3.5rem)}

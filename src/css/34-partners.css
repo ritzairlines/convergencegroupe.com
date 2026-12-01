@@ -1,0 +1,35 @@
+/* partners: the CØNVERGENCE chapter of the clients list on ritzmpindi.com */
+.partners .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.partners .label{color:var(--red);margin-bottom:.8rem}
+.pdeck{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem .9rem;max-width:56rem}
+@media (min-width:44rem){.pdeck{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem 1.2rem}}
+.pdeck li{perspective:1000px;min-width:0}
+.pc{-webkit-appearance:none;appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:block;width:100%;max-width:100%;aspect-ratio:5/7;position:relative;transform:rotate(var(--tilt,0deg));transition:transform .35s var(--ease),opacity .5s var(--ease);-webkit-tap-highlight-color:transparent}
+.pc:hover,.pc:focus-visible,.pc[aria-pressed="true"]{transform:rotate(0) translateY(-8px)}
+.pc:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:14px}
+.pc .in{position:absolute;inset:0;display:block;transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.pc[aria-pressed="true"] .in,.pc:focus-visible .in{transform:rotateY(180deg)}
+@media (hover:hover){.pc:hover .in{transform:rotateY(180deg)}}
+.pf,.pb{position:absolute;inset:0;display:flex;flex-direction:column;padding:.75rem;border-radius:14px;-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:0 10px 24px rgba(18,18,20,.14);overflow:hidden}
+.pf{background:var(--paper);border:1.5px solid var(--ink)}
+.pf::after{content:"";position:absolute;inset:.45rem;border:1px solid var(--line);border-radius:9px;pointer-events:none}
+.pb{background-color:var(--red);background-image:repeating-linear-gradient(45deg,rgba(250,249,246,.09) 0 2px,transparent 2px 11px);color:var(--paper);border:1.5px solid var(--red);transform:rotateY(180deg);padding:1rem}
+.idx{display:flex;flex-direction:column;align-items:center;width:max-content;font-family:var(--disp);font-size:1.45rem;line-height:.9;color:var(--red);position:relative;z-index:1}
+.idx .omark{font-size:.85rem;margin-top:.3rem;color:var(--ink)}
+.idx .omark::after{background:var(--red)}
+.idx.br{position:absolute;right:.75rem;bottom:.75rem;transform:rotate(180deg)}
+.pname{margin:auto 0;padding:0 .35rem;text-align:center;font-family:var(--sans);font-weight:500;letter-spacing:-.02em;font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.1;overflow-wrap:anywhere}
+.pk{font-size:.5625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(250,249,246,.85)}
+.pn{margin-top:.5rem;font-family:var(--sans);font-weight:500;letter-spacing:-.02em;font-size:1.15rem;line-height:1.1}
+.pt{margin-top:auto;font-size:.875rem;line-height:1.35}
+.deckhint{margin:1.2rem 0 0;font-size:.8125rem;color:var(--grey)}
+.pdeck.deal .pc{opacity:0;transform:translateY(28px) rotate(0)}
+.pdeck.deal.dealt .pc{opacity:1;transform:rotate(var(--tilt,0deg));transition-delay:calc(var(--i)*45ms)}
+.pdeck.deal.dealt .pc:hover,.pdeck.deal.dealt .pc:focus-visible,.pdeck.deal.dealt .pc[aria-pressed="true"]{transform:rotate(0) translateY(-8px);transition-delay:0s}
+/* cards: hide the face that is turned away, so the front's marks never show through on phones */
+.pf,.pb{transition:visibility 0s linear .3s}
+.pb{visibility:hidden}
+.pc[aria-pressed="true"] .pf,.pc:focus-visible .pf{visibility:hidden}
+.pc[aria-pressed="true"] .pb,.pc:focus-visible .pb{visibility:visible}
+@media (hover:hover){.pc:hover .pf{visibility:hidden}.pc:hover .pb{visibility:visible}}
+

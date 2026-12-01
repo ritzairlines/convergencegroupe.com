@@ -1,0 +1,5 @@
+/* blur reveal */
+.bl .w{display:inline-block;white-space:nowrap}
+.bl .c{display:inline-block;transition:filter .7s ease,opacity .7s ease}
+.bl.pre .c{filter:blur(12px);opacity:.15}
+

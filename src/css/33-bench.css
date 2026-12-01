@@ -1,0 +1,17 @@
+/* bench bento */
+.bench .wrap{padding-block:clamp(3.5rem,7vw,5.5rem)}
+.bench .label{color:var(--red)}
+.tri{font-family:var(--disp);font-weight:400;font-size:clamp(3rem,9vw,6.5rem);line-height:.84;margin-top:1.2rem;text-transform:uppercase;letter-spacing:-.005em}
+.tri span{display:block;position:relative}
+.tri span+span{color:var(--paper);-webkit-text-stroke:.05em var(--ink);paint-order:stroke fill}
+.tri span:nth-child(2){color:var(--red)}
+.bento{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:2.25rem}
+@media (min-width:40rem){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64rem){.bento{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.role{border-radius:var(--r-card);padding:1.4rem;min-height:10rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;color:var(--paper);background:var(--ink);min-width:0;transition:transform .3s var(--ease),background .25s}
+.role:hover{transform:translateY(-4px);background:var(--red)}
+.role h3{font-family:var(--serif);font-size:2rem;line-height:1}
+.role p{margin:0;font-size:.9375rem;line-height:1.45;color:rgba(250,249,246,.88)}
+.role .k{font-family:var(--disp);font-size:clamp(2.6rem,5vw,3.5rem);line-height:.85;color:var(--red);transition:color .25s}
+.role:hover .k{color:var(--ink)}
+

@@ -1,0 +1,13 @@
+{
+ "draft": {
+  "title": "Convergence Redesign",
+  "bar": "<b>Draft for review</b> &middot; Not live. convergencegroupe.com doesn&rsquo;t change until Ritz approves this.",
+  "bar_css": ".draftbar{position:fixed;z-index:48;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 12px);max-width:calc(100% - 24px);background:#FFE14D;color:#121214;font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-size:.6875rem;font-weight:600;line-height:1.4;padding:.5rem .9rem;border-radius:999px;box-shadow:0 6px 18px rgba(18,18,20,.18)}.draftbar b{letter-spacing:.14em;text-transform:uppercase}",
+  "replace": [
+   [
+    "<a class=\"pill solid\" href=\"/brief/\">",
+    "<a class=\"pill solid\" href=\"https://convergencegroupe.com/brief/\" rel=\"noopener\" target=\"_blank\">"
+   ]
+  ]
+ }
+}
